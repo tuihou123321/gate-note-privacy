@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gate 笔记下载插件隐私政策</title>
+  <meta
+    name="description"
+    content="Gate 笔记下载插件隐私政策。说明插件如何读取 Gate 笔记页面内容并将数据导出为 Markdown 或 Excel 文件。"
+  />
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2329;
+      --sub: #5f6b7a;
+      --line: #e5e6eb;
+      --primary: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+      line-height: 1.3;
+    }
+
+    .desc {
+      margin: 0 0 28px;
+      color: var(--sub);
+      font-size: 15px;
+    }
+
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 12px;
+      font-size: 22px;
+      line-height: 1.4;
+      padding-left: 10px;
+      border-left: 4px solid var(--primary);
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    ul {
+      margin: 10px 0 10px 22px;
+      padding: 0;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--sub);
+      font-size: 14px;
+    }
+
+    .highlight {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 14px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .contact {
+      background: #fafafa;
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 10px;
+    }
+
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        margin: 20px auto;
+        padding: 0 12px;
+      }
+
+      .card {
+        padding: 20px;
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      h2 {
+        font-size: 19px;
+      }
+
+      p,
+      li {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="highlight">Privacy Policy</div>
+      <h1>Gate 笔记下载插件隐私政策</h1>
+      <p class="desc">
+        最后更新日期：2026-03-07
+      </p>
+
+      <h2>一、概述</h2>
+      <p>
+        Gate 笔记下载插件（以下简称“本插件”）是一款用于帮助用户从 Gate
+        笔记页面导出笔记内容的浏览器扩展程序。
+      </p>
+      <p>
+        本插件仅在用户主动使用时读取当前页面内容，并将笔记导出为 Markdown
+        或 Excel 文件下载到用户本地设备。
+      </p>
+      <p>
+        我们重视用户隐私，并承诺仅在实现插件核心功能所必需的范围内处理相关数据。
+      </p>
+
+      <h2>二、我们访问的数据类型</h2>
+      <p>
+        在用户主动使用本插件导出笔记时，本插件可能会读取用户当前打开的 Gate
+        笔记页面中的内容，包括但不限于：
+      </p>
+      <ul>
+        <li>笔记标题</li>
+        <li>笔记正文</li>
+        <li>笔记时间信息</li>
+        <li>页面中的结构化文本内容</li>
+      </ul>
+      <p>
+        上述内容仅用于生成用户主动选择导出的 Markdown 或 Excel 文件。
+      </p>
+
+      <h2>三、数据的使用方式</h2>
+      <p>本插件读取的数据仅用于实现以下功能：</p>
+      <ul>
+        <li>根据用户选择的时间范围筛选笔记内容</li>
+        <li>生成 Markdown 格式导出文件</li>
+        <li>生成 Excel 格式导出文件</li>
+        <li>将导出文件下载到用户本地设备</li>
+      </ul>
+      <p>
+        所有处理逻辑均在用户本地浏览器环境中完成。
+      </p>
+
+      <h2>四、数据存储与传输</h2>
+      <p>
+        本插件<span><strong>不会将用户数据上传到开发者服务器</strong></span>。
+      </p>
+      <p>
+        本插件不会对用户笔记内容进行云端存储、同步、出售或共享。导出的文件由用户自行保存到本地设备。
+      </p>
+
+      <h2>五、数据共享</h2>
+      <p>
+        本插件不会向任何第三方出售、共享或传输用户数据。
+      </p>
+      <p>用户数据不会被用于以下用途：</p>
+      <ul>
+        <li>广告投放</li>
+        <li>用户画像</li>
+        <li>行为分析</li>
+        <li>与插件核心功能无关的用途</li>
+      </ul>
+
+      <h2>六、权限说明</h2>
+      <p>为实现插件的核心功能，本插件可能会申请以下浏览器权限：</p>
+      <ul>
+        <li>
+          <strong>activeTab</strong>：用于在用户点击插件时临时访问当前活动页面内容。
+        </li>
+        <li>
+          <strong>tabs</strong>：用于识别当前标签页并与对应页面进行交互。
+        </li>
+        <li>
+          <strong>downloads</strong>：用于生成并下载用户主动导出的文件。
+        </li>
+        <li>
+          <strong>Host Permissions</strong>：用于在 Gate
+          笔记相关页面中读取用户有权访问的页面内容，以实现导出功能。
+        </li>
+      </ul>
+      <p>这些权限仅用于实现笔记导出这一单一用途。</p>
+
+      <h2>七、用户控制权</h2>
+      <p>只有在以下情况下，本插件才会读取页面内容：</p>
+      <ul>
+        <li>用户主动打开 Gate 笔记页面</li>
+        <li>用户主动点击本插件</li>
+        <li>用户主动选择导出时间范围与导出格式</li>
+      </ul>
+      <p>
+        用户可以随时停止使用本插件，也可以通过卸载扩展程序终止其所有功能。
+      </p>
+
+      <h2>八、隐私政策更新</h2>
+      <p>
+        如果本插件的功能、权限或数据处理方式发生变化，本隐私政策可能会相应更新。更新后的版本将发布在本页面。
+      </p>
+
+      <h2>九、联系方式</h2>
+      <p>如果您对本隐私政策有任何疑问，可通过以下方式联系开发者：</p>
+      <div class="contact">
+        <p><strong>开发者名称：</strong>佐老板</p>
+        <p><strong>联系邮箱：</strong>chrome0423@gmail.com</p>
+      </div>
+
+      <div class="footer">
+        <p>
+          本页面用于 Chrome Web Store 审核及用户公开查看。
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
